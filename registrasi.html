@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrasi - Sambal Shamila</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <main>
+    <section class="auth">
+      <div class="auth-photo"></div>
+      <div class="auth-panel">
+        <form class="auth-form" onsubmit="return false">
+          <h1>Buat akun</h1>
+          <p class="page-sub">Cukup satu menit.</p>
+          <div class="field">
+            <label class="lbl" for="nama">Nama lengkap</label>
+            <input class="input" id="nama" type="text" placeholder="Nama sesuai KTP">
+          </div>
+          <div class="field">
+            <label class="lbl" for="email">Email</label>
+            <input class="input" id="email" type="email" placeholder="nama@email.com">
+          </div>
+          <div class="field">
+            <label class="lbl" for="hp">Nomor HP</label>
+            <input class="input" id="hp" type="tel" placeholder="08xx xxxx xxxx">
+          </div>
+          <div class="field">
+            <label class="lbl" for="pw">Kata sandi</label>
+            <input class="input" id="pw" type="password" placeholder="Minimal 8 karakter">
+          </div>
+          <label class="check-line"><input type="checkbox"> Saya setuju dengan syarat &amp; ketentuan</label>
+          <a class="btn btn-block" href="beranda.html">Daftar</a>
+          <p class="auth-alt">Sudah punya akun? <a class="link-red" href="login.html">Masuk</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="style.js"></script>
+</body>
+
+</html>

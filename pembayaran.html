@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pembayaran - Sambal Shamila</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><span aria-hidden="true"></span> Sambal Shamila</a>
+      <form class="search" role="search" onsubmit="return false">
+        <span aria-hidden="true"></span>
+        <input type="text" placeholder="Cari sambal..." aria-label="Cari sambal">
+        <a class="btn" href="katalog.html">Cari</a>
+      </form>
+      <nav class="nav-links">
+        <a href="index.html">Beranda</a>
+        <a href="katalog.html">Produk</a>
+        <a href="lacak-pesanan.html">Lacak Pesanan</a>
+        <a href="tentang-kami.html">Tentang Kami</a>
+        <a href="keranjang.html"><span aria-hidden="true"></span> Keranjang</a>
+        <a class="btn btn-outline" href="login.html">Masuk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container page">
+      <h1>Pembayaran</h1>
+      <div class="checkout">
+        <div class="stack">
+          <section class="card">
+            <h3>Alamat pengiriman</h3>
+            <div class="grid-2">
+              <div><label class="lbl" for="penerima">Nama penerima</label><input class="input is-filled" id="penerima"
+                  type="text" value="Azril Fajar"></div>
+              <div><label class="lbl" for="hp">Nomor HP</label><input class="input is-filled" id="hp" type="tel"
+                  value="0812 3456 7890"></div>
+            </div>
+            <div class="field" style="margin-top:14px;margin-bottom:0">
+              <label class="lbl" for="alamat">Alamat lengkap</label>
+              <input class="input is-filled" id="alamat" type="text"
+                value="Jl. Tanimbar No. 22, Kota Malang, Jawa Timur">
+            </div>
+          </section>
+
+          <section class="card">
+            <h3>Pengiriman</h3>
+            <label class="choice"><input type="radio" name="kirim" checked><span class="grow">Reguler · 2–3
+                hari</span><span>Rp18.000</span></label>
+            <label class="choice"><input type="radio" name="kirim"><span class="grow">Same day · hari
+                ini</span><span>Rp35.000</span></label>
+          </section>
+
+          <section class="card">
+            <h3>Metode pembayaran</h3>
+            <label class="choice"><input type="radio" name="bayar" checked><span class="grow">Transfer virtual account
+                (BCA, BNI, Mandiri)</span></label>
+            <label class="choice"><input type="radio" name="bayar"><span class="grow">E-wallet (GoPay, OVO,
+                DANA)</span></label>
+            <label class="choice"><input type="radio" name="bayar"><span class="grow">Bayar di tempat
+                (COD)</span></label>
+          </section>
+        </div>
+
+        <aside class="card summary">
+          <h3>Pesananmu</h3>
+          <div class="sum-row"><span>Bawang Mercon × 1</span><span>Rp15.000</span></div>
+          <div class="sum-row"><span>Sambal Trasi × 2</span><span>Rp15.000</span></div>
+          <div class="sum-row"><span>Ongkir</span><span>Rp18.000</span></div>
+          <div class="sum-row discount"><span>Voucher</span><span>−Rp15.000</span></div>
+          <div class="sum-total"><span>Total bayar</span><strong id="summary-total">Rp63.000</strong></div>
+          <button class="btn btn-block" id="btn-bayar" type="button" style="margin-top:14px">Bayar sekarang</button>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <p class="secure"><span aria-hidden="true"></span> Pembayaran aman dan terenkripsi</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal-overlay" id="modal-sukses" role="dialog" aria-modal="true" aria-labelledby="modal-sukses-title"
+    aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="btn-tutup-modal" type="button" aria-label="Tutup pop-up">✕</button>
+      <div class="modal-icon" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <h2 id="modal-sukses-title">Pembayaran Berhasil!</h2>
+      <p class="modal-desc">Terima kasih! Transaksimu telah dikonfirmasi dan pesanan sedang diproses.</p>
+      <div class="modal-details">
+        <div class="modal-detail-row">
+          <span>No. Pesanan</span>
+          <strong id="modal-order-id">SN-20932</strong>
+        </div>
+        <div class="modal-detail-row">
+          <span>Penerima</span>
+          <strong id="modal-penerima">-</strong>
+        </div>
+        <div class="modal-detail-row">
+          <span>Pengiriman</span>
+          <strong id="modal-pengiriman">-</strong>
+        </div>
+        <div class="modal-detail-row">
+          <span>Metode Bayar</span>
+          <strong id="modal-metode">-</strong>
+        </div>
+        <div class="modal-detail-row total">
+          <span>Total Dibayar</span>
+          <strong id="modal-total">Rp63.000</strong>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a class="btn btn-block" href="riwayat-pesanan.html">Lihat Riwayat Pesanan</a>
+        <a class="btn btn-outline btn-block" href="katalog.html">Lanjut Belanja</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand"><span aria-hidden="true"></span> Sambal Shamila</div>
+        <p>Sambal rumahan dari cabai segar Jawa Timur. Tanpa pengawet, dikirim ke seluruh Indonesia.</p>
+        <p><span aria-hidden="true"></span> Jl. Raya Darmo No. 88, Surabaya</p>
+      </div>
+      <div>
+        <h4>Belanja</h4>
+        <ul>
+          <li><a href="katalog.html">Semua produk</a></li>
+          <li><a href="katalog.html">Terlaris</a></li>
+          <li><a href="katalog.html">Paket hemat</a></li>
+          <li><a href="keranjang.html">Voucher</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Bantuan</h4>
+        <ul>
+          <li><a href="lacak-pesanan.html">Lacak pesanan</a></li>
+          <li><a href="pembayaran.html">Cara pembayaran</a></li>
+          <li><a href="riwayat-pesanan.html">Pengembalian barang</a></li>
+          <li><a href="beranda.html">Pertanyaan umum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hubungi kami</h4>
+        <ul>
+          <li><span aria-hidden="true"></span> WhatsApp 0812 0000 1234</li>
+          <li><span aria-hidden="true"></span> halo@sambalshamila.id</li>
+          <li>Senin–Sabtu, 08.00–17.00</li>
+          <li>BCA · QRIS · GoPay · JNE</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Sambal Shamila. Hak cipta dilindungi.</span>
+      <span><a href="beranda.html">Syarat &amp; Ketentuan</a> · <a href="beranda.html">Kebijakan Privasi</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btnBayar = document.getElementById("btn-bayar");
+      const modal = document.getElementById("modal-sukses");
+      const btnTutup = document.getElementById("btn-tutup-modal");
+      const formError = document.getElementById("form-error");
+
+      const inputPenerima = document.getElementById("penerima");
+      const inputHp = document.getElementById("hp");
+      const inputAlamat = document.getElementById("alamat");
+
+      const modalOrderId = document.getElementById("modal-order-id");
+      const modalPenerima = document.getElementById("modal-penerima");
+      const modalPengiriman = document.getElementById("modal-pengiriman");
+      const modalMetode = document.getElementById("modal-metode");
+      const modalTotal = document.getElementById("modal-total");
+      const summaryTotal = document.getElementById("summary-total");
+
+      function rapikanTeks(teks) {
+        return (teks || "").replace(/\s+/g, " ").trim();
+      }
+
+      function bukaModal() {
+        const nama = rapikanTeks(inputPenerima.value);
+        const hp = rapikanTeks(inputHp.value);
+        const alamat = rapikanTeks(inputAlamat.value);
+
+        if (!nama || !hp || !alamat) {
+          formError.textContent = "Mohon lengkapi nama penerima, nomor HP, dan alamat pengiriman.";
+          formError.classList.add("is-visible");
+          if (!nama) inputPenerima.focus();
+          else if (!hp) inputHp.focus();
+          else inputAlamat.focus();
+          return;
+        }
+
+        formError.classList.remove("is-visible");
+        formError.textContent = "";
+
+        const kirimTerpilih = document.querySelector('input[name="kirim"]:checked');
+        const bayarTerpilih = document.querySelector('input[name="bayar"]:checked');
+
+        const teksKirim = kirimTerpilih
+          ? rapikanTeks(kirimTerpilih.parentElement.querySelector(".grow").textContent)
+          : "-";
+        const teksBayar = bayarTerpilih
+          ? rapikanTeks(bayarTerpilih.parentElement.querySelector(".grow").textContent)
+          : "-";
+
+        const nomorAcak = Math.floor(20932 + Math.random() * 900);
+        modalOrderId.textContent = "SN-" + nomorAcak;
+        modalPenerima.textContent = nama;
+        modalPengiriman.textContent = teksKirim;
+        modalMetode.textContent = teksBayar;
+        modalTotal.textContent = summaryTotal.textContent;
+
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        btnTutup.focus();
+      }
+
+      function tutupModal() {
+        modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        btnBayar.focus();
+      }
+
+      btnBayar.addEventListener("click", bukaModal);
+      btnTutup.addEventListener("click", tutupModal);
+
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) {
+          tutupModal();
+        }
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && modal.classList.contains("is-open")) {
+          tutupModal();
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>

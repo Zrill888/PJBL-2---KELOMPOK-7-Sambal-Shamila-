@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail Produk - Sambal Shamila</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="beranda.html"><span aria-hidden="true"></span> Sambal Shamila</a>
+      <form class="search" role="search" onsubmit="return false">
+        <span aria-hidden="true"></span>
+        <input type="text" placeholder="Cari sambal..." aria-label="Cari sambal">
+        <a class="btn" href="katalog.html">Cari</a>
+      </form>
+      <nav class="nav-links">
+        <a href="beranda.html">Beranda</a>
+        <a href="katalog.html">Produk</a>
+        <a href="lacak-pesanan.html">Lacak Pesanan</a>
+        <a href="tentang-kami.html">Tentang Kami</a>
+        <a href="keranjang.html"><span aria-hidden="true"></span> Keranjang</a>
+        <a class="btn btn-outline" href="profil.html">Masuk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container page">
+      <p class="breadcrumb"><a href="katalog.html">Produk</a> › Sambal Cumi</p>
+      <div class="detail">
+        <div class="detail-img"><img src="img/cumi.jpg" alt="Sambal Cumi"></div>
+        <div class="detail-info">
+          <span class="chip">Pedas</span>
+          <h1>Sambal Cumi</h1>
+          <p class="rating-line"><span class="stars">★★★★★</span> 4.9 (<a class="link-red" href="#ulasan-pelanggan">312 ulasan</a>) · 1.200 terjual</p>
+          <p class="detail-price">Rp15.000</p>
+          <p class="detail-desc">Cumi segar, cabai rawit setan, dan sedikit petai. Cocok untuk dimakan bersama nasi
+            hangat.</p>
+          <p class="opt-label">Ukuran</p>
+          <div class="size-opts">
+            <a class="size-opt is-active" href="detail-produk.html">150 gr</a>
+            <a class="size-opt" href="detail-produk.html">250 gr · Rp62.000</a>
+          </div>
+          <p class="opt-label">Jumlah</p>
+          <div class="qty">
+            <button type="button" id="kurangi" disabled>−</button>
+            <input class="formJumlah" id="jumlah" type="number" value="1" min="1" aria-label="Jumlah barang"
+              readonly>
+            <button type="button" id="tambah">+</button>
+            <span class="stock">Stok 48</span>
+          </div>
+          <div class="detail-actions">
+            <a class="btn" href="keranjang.html">Tambah ke keranjang</a>
+            <a class="btn btn-green" href="pembayaran.html">Beli sekarang</a>
+          </div>
+          <div class="spec">
+            <div><span>Bahan</span><span>Cabai, petai, garam, cumi</span></div>
+            <div><span>Daya tahan</span><span>3 bulan, simpan di kulkas setelah dibuka</span></div>
+          </div>
+        </div>
+      </div>
+
+      <section class="product-reviews" id="ulasan-pelanggan" aria-labelledby="judul-ulasan">
+        <div class="reviews-header">
+          <div>
+            <h2 id="judul-ulasan">Ulasan Pembeli</h2>
+            <p class="page-sub">Rating dan ulasan dari pelanggan yang sudah pernah membeli Sambal Cumi.</p>
+          </div>
+          <a class="btn btn-outline" href="ulasan.html">Tulis ulasan</a>
+        </div>
+
+        <div class="card review-summary">
+          <div class="review-score">
+            <div class="score-num">4.9<span>/5</span></div>
+            <div class="stars" aria-label="Rating rata-rata 4.9 dari 5 bintang">★★★★★</div>
+            <p>312 ulasan pembeli terverifikasi</p>
+          </div>
+          <div class="review-bars" aria-label="Distribusi rating bintang">
+            <div class="bar-row">
+              <span>5 ★</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 90%"></div></div>
+              <span class="bar-count">281</span>
+            </div>
+            <div class="bar-row">
+              <span>4 ★</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 8%"></div></div>
+              <span class="bar-count">25</span>
+            </div>
+            <div class="bar-row">
+              <span>3 ★</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 2%"></div></div>
+              <span class="bar-count">6</span>
+            </div>
+            <div class="bar-row">
+              <span>2 ★</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 0%"></div></div>
+              <span class="bar-count">0</span>
+            </div>
+            <div class="bar-row">
+              <span>1 ★</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 0%"></div></div>
+              <span class="bar-count">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pills review-filters" role="group" aria-label="Filter ulasan berdasarkan bintang">
+          <button type="button" class="pill is-active" data-filter="all">Semua (312)</button>
+          <button type="button" class="pill" data-filter="5">5 Bintang (281)</button>
+          <button type="button" class="pill" data-filter="4">4 Bintang (25)</button>
+          <button type="button" class="pill" data-filter="3">3 Bintang (6)</button>
+        </div>
+
+        <div class="review-list" id="daftar-ulasan">
+          <article class="card review" data-rating="5">
+            <div class="review-top">
+              <div class="reviewer-info">
+                <strong>Siti N.</strong>
+                <span class="verified-badge">✓ Sudah membeli</span>
+              </div>
+              <span>2 hari lalu</span>
+            </div>
+            <div class="review-meta">
+              <span class="stars" aria-label="5 dari 5 bintang">★★★★★</span>
+              <span class="review-variant">Varian: 150 gr · Pembelian ke-3</span>
+            </div>
+            <p>Cuminya banyak dan empuk, tidak amis sama sekali. Pedasnya nendang dan petainya masih terasa segar. Paling cocok dimakan dengan nasi hangat dan telur dadar.</p>
+            <div class="review-foot">
+              <button type="button" class="helpful-btn" data-count="18" aria-pressed="false">Membantu (18)</button>
+            </div>
+          </article>
+
+          <article class="card review" data-rating="5">
+            <div class="review-top">
+              <div class="reviewer-info">
+                <strong>Andi W.</strong>
+                <span class="verified-badge">✓ Sudah membeli</span>
+              </div>
+              <span>5 hari lalu</span>
+            </div>
+            <div class="review-meta">
+              <span class="stars" aria-label="5 dari 5 bintang">★★★★★</span>
+              <span class="review-variant">Varian: 250 gr · Pembelian ke-2</span>
+            </div>
+            <p>Ukuran 250 gr lebih hemat untuk stok di rumah. Segel botol rapat, pengiriman ke Malang aman tanpa bocor. Rasanya konsisten pedas gurih.</p>
+            <div class="review-foot">
+              <button type="button" class="helpful-btn" data-count="11" aria-pressed="false">Membantu (11)</button>
+            </div>
+          </article>
+
+          <article class="card review" data-rating="4">
+            <div class="review-top">
+              <div class="reviewer-info">
+                <strong>Rina P.</strong>
+                <span class="verified-badge">✓ Sudah membeli</span>
+              </div>
+              <span>1 minggu lalu</span>
+            </div>
+            <div class="review-meta">
+              <span class="stars" aria-label="4 dari 5 bintang">★★★★☆</span>
+              <span class="review-variant">Varian: 150 gr</span>
+            </div>
+            <p>Bumbunya wangi dan potongan petainya pas. Untuk ukuran 150 gr cepat habis karena sekeluarga suka, lain kali mau langsung pesan yang 250 gr.</p>
+            <div class="review-foot">
+              <button type="button" class="helpful-btn" data-count="7" aria-pressed="false">Membantu (7)</button>
+            </div>
+          </article>
+
+          <article class="card review" data-rating="5">
+            <div class="review-top">
+              <div class="reviewer-info">
+                <strong>Fajar H.</strong>
+                <span class="verified-badge">✓ Sudah membeli</span>
+              </div>
+              <span>2 minggu lalu</span>
+            </div>
+            <div class="review-meta">
+              <span class="stars" aria-label="5 dari 5 bintang">★★★★★</span>
+              <span class="review-variant">Varian: 250 gr · Pembelian ke-4</span>
+            </div>
+            <p>Sudah langganan Sambal Cumi dari bulan lalu. Minyaknya pas tidak berlebihan, cuminya tidak alot, dan tahan lama disimpan di kulkas.</p>
+            <div class="review-foot">
+              <button type="button" class="helpful-btn" data-count="9" aria-pressed="false">Membantu (9)</button>
+            </div>
+          </article>
+
+          <article class="card review" data-rating="3">
+            <div class="review-top">
+              <div class="reviewer-info">
+                <strong>Dian K.</strong>
+                <span class="verified-badge">✓ Sudah membeli</span>
+              </div>
+              <span>3 minggu lalu</span>
+            </div>
+            <div class="review-meta">
+              <span class="stars" aria-label="3 dari 5 bintang">★★★☆☆</span>
+              <span class="review-variant">Varian: 150 gr</span>
+            </div>
+            <p>Rasa cumi dan bumbunya enak, hanya saja tingkat pedasnya agak terlalu kuat buat saya yang kurang tahan pedas. Kemasan botol kaca aman.</p>
+            <div class="review-foot">
+              <button type="button" class="helpful-btn" data-count="4" aria-pressed="false">Membantu (4)</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews-footer">
+          <span id="status-ulasan">Menampilkan 5 ulasan terbaru dari pembeli terverifikasi</span>
+          <a class="link-red" href="ulasan.html">Lihat semua ulasan →</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand"><span aria-hidden="true"></span> Sambal Shamila</div>
+        <p>Sambal rumahan dari cabai segar Jawa Timur. Tanpa pengawet, dikirim ke seluruh Indonesia.</p>
+        <p><span aria-hidden="true"></span> Jl. Raya Darmo No. 88, Surabaya</p>
+      </div>
+      <div>
+        <h4>Belanja</h4>
+        <ul>
+          <li><a href="katalog.html">Semua produk</a></li>
+          <li><a href="katalog.html">Terlaris</a></li>
+          <li><a href="katalog.html">Paket hemat</a></li>
+          <li><a href="keranjang.html">Voucher</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Bantuan</h4>
+        <ul>
+          <li><a>Lacak pesanan</a></li>
+          <li><a>Cara pembayaran</a></li>
+          <li><a>Pengembalian barang</a></li>
+          <li><a>Pertanyaan umum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hubungi kami</h4>
+        <ul>
+          <li><span aria-hidden="true"></span> WhatsApp 0812 0000 1234</li>
+          <li><span aria-hidden="true"></span> halo@sambalnusantara.id</li>
+          <li>Senin–Sabtu, 08.00–17.00</li>
+          <li>BCA · QRIS · GoPay · JNE</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Sambal Nusantara. Hak cipta dilindungi.</span>
+      <span><a href="beranda.html">Syarat &amp; Ketentuan</a> · <a href="beranda.html">Kebijakan Privasi</a></span>
+    </div>
+  </footer>
+
+  <script src="style.js"></script>
+</body>
+
+</html>
